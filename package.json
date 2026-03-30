@@ -1,0 +1,52 @@
+{
+  "name": "nanoclaw-bdr-automation",
+  "version": "1.0.0",
+  "description": "Automated customer identification and personalized email draft generation for CloudBees Unify sales using NanoClaw",
+  "main": "agents/queue-generator.js",
+  "type": "module",
+  "scripts": {
+    "test": "node agents/salesforce-scanner.js && node agents/scoring-engine.js && node agents/queue-generator.js",
+    "scan:salesforce": "node agents/salesforce-scanner.js",
+    "scan:gmail": "node agents/gmail-bdr-scanner.js",
+    "scan:confluence": "node agents/confluence-scanner.js",
+    "scan:linkedin": "node agents/linkedin-scanner.js",
+    "scan:web": "node agents/web-crawler.js",
+    "score": "node agents/scoring-engine.js",
+    "classify": "node agents/play-classifier.js",
+    "queue": "node agents/queue-generator.js",
+    "install-agents": "./install.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MmaxwellCB/Nanoclaw_BDR.git"
+  },
+  "keywords": [
+    "bdr",
+    "sales-automation",
+    "cloudbees",
+    "nanoclaw",
+    "ai-email-drafts",
+    "lead-scoring",
+    "salesforce"
+  ],
+  "author": "MmaxwellCB",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/MmaxwellCB/Nanoclaw_BDR/issues"
+  },
+  "homepage": "https://github.com/MmaxwellCB/Nanoclaw_BDR#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "better-sqlite3": "^11.8.1",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "googleapis": "^144.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "os": [
+    "darwin"
+  ]
+}

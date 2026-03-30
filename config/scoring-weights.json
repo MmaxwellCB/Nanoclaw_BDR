@@ -1,0 +1,85 @@
+{
+  "component_weights": {
+    "icp_fit": 0.35,
+    "trigger_strength": 0.25,
+    "relationship": 0.15,
+    "play_clarity": 0.15,
+    "technical_fit": 0.10
+  },
+  "icp_criteria": {
+    "software_company": 30,
+    "engineer_tiers": {
+      "500_plus": 30,
+      "200_to_499": 25,
+      "100_to_199": 20,
+      "50_to_99": 10,
+      "under_50": 0
+    },
+    "has_devops_team": 20,
+    "enterprise_segment": 20
+  },
+  "trigger_values": {
+    "high_value": {
+      "renewal_60_days": 30,
+      "renewal_90_days": 25,
+      "executive_change": 25,
+      "funding_round": 20,
+      "compliance_deadline": 25
+    },
+    "medium_value": {
+      "product_launch": 15,
+      "team_growth": 15,
+      "tech_stack_change": 15,
+      "competitor_mention": 10
+    },
+    "low_value": {
+      "general_inquiry": 5,
+      "content_download": 5
+    }
+  },
+  "pain_signal_values": {
+    "critical": 20,
+    "high": 15,
+    "medium": 10,
+    "low": 5
+  },
+  "relationship_factors": {
+    "champion_identified": 25,
+    "active_engagement": 20,
+    "multiple_contacts": 15,
+    "recent_interaction": 10,
+    "cold_account": 0
+  },
+  "play_clarity_bonuses": {
+    "single_clear_play": 25,
+    "two_plays_identified": 20,
+    "three_plays_identified": 15,
+    "multiple_signals_one_play": 20,
+    "vague_signals": 5
+  },
+  "technical_fit_criteria": {
+    "known_compatible_tools": 30,
+    "cloud_native": 25,
+    "microservices": 20,
+    "kubernetes": 25,
+    "legacy_monolith": 10
+  },
+  "blockers": {
+    "saas_prohibited": 0.3,
+    "budget_frozen": 0.5,
+    "recent_competitive_win": 0.4,
+    "no_decision_maker_access": 0.6
+  },
+  "thresholds": {
+    "tier_1_min": 75,
+    "tier_2_min": 60,
+    "tier_3_min": 40,
+    "disqualify_below": 25
+  },
+  "confidence_adjustments": {
+    "high_data_quality": 1.0,
+    "medium_data_quality": 0.9,
+    "low_data_quality": 0.75,
+    "minimal_data": 0.6
+  }
+}

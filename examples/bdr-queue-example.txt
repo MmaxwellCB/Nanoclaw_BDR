@@ -1,0 +1,367 @@
+🎯 DAILY BDR QUEUE - March 27, 2026
+═══════════════════════════════════════════════════════════════════════════
+
+Generated: 7:05 AM CST
+Total accounts: 20
+Average score: 68.3
+Primary plays: Control_Plane (8), Smart_Tests (7), Release_Orchestration (3), Feature_Management (2)
+
+═══════════════════════════════════════════════════════════════════════════
+RANK 1/20 | SCORE: 87 | ACME CORP
+═══════════════════════════════════════════════════════════════════════════
+
+📊 ACCOUNT OVERVIEW
+Company: Acme Corp
+Industry: Software / E-commerce
+Size: 450 engineers
+Domain: acmecorp.com
+Relationship: Prospect (no prior contact)
+
+🎯 PRIMARY PLAY: Smart_Tests
+Confidence: 85%
+
+🔔 WHY NOW (Top 3 Signals):
+1. ✅ QA Engineer hiring [web, 3 days ago, 75% confidence]
+   → Job posting for "Senior SDET - Test Automation"
+
+2. ✅ "Flaky tests blocking merges" [email, 5 days ago, 80% confidence]
+   → Email from jennifer.lee@acmecorp.com to team
+
+3. ✅ GitHub Actions usage detected [web, 12 days ago, 60% confidence]
+   → Engineering blog: "How we use GitHub Actions"
+
+📌 SCORE BREAKDOWN:
+ICP Fit: 28/35 (Software company, 450 engineers, multi-team)
+Trigger Strength: 24/25 (Recent hiring + pain mention)
+Relationship: 5/15 (No prior relationship)
+Play Clarity: 13/15 (85% of signals point to Smart Tests)
+Technical Fit: 8/10 (SaaS-willing, cloud-native signals)
+TOTAL: 87/100
+
+👤 PRIMARY CONTACT:
+Name: Jennifer Lee
+Title: VP Engineering
+Email: jennifer.lee@acmecorp.com
+LinkedIn: linkedin.com/in/jennifer-lee-acme
+Persona: Engineering_Leadership
+
+───────────────────────────────────────────────────────────────────────────
+📧 EMAIL DRAFT
+───────────────────────────────────────────────────────────────────────────
+
+TO: jennifer.lee@acmecorp.com
+SUBJECT: Scaling your QA team—test suite performance
+
+Hi Jennifer,
+
+Congrats on the SDET posting I saw this week. Growing the quality team
+usually means test suites are feeling the strain.
+
+Most teams we work with hit a wall around 400-500 engineers where test
+runtimes start blocking merges. CloudBees Smart Tests uses AI to cut test
+execution time by 40-60% while keeping full coverage—no manual test selection
+or framework changes needed.
+
+Your GitHub Actions setup would integrate directly. Worth a 15-minute call
+to see if this fits your scaling plans?
+
+Best,
+[Your name]
+CloudBees
+
+───────────────────────────────────────────────────────────────────────────
+📞 CALL OPENER
+───────────────────────────────────────────────────────────────────────────
+
+"Jennifer, is this a good time? I'm calling from CloudBees. I saw you're
+hiring QA engineers and wanted to ask—are your test suite runtimes keeping
+up with the team's growth, or are you seeing CI pipelines slow down as
+coverage expands?"
+
+[Wait for response, then pivot to Smart Tests solution based on confirmation]
+
+───────────────────────────────────────────────────────────────────────────
+💼 LINKEDIN MESSAGE (196 chars)
+───────────────────────────────────────────────────────────────────────────
+
+Jennifer - noticed you're scaling the QA team at Acme. Most teams at 400+
+engineers hit test performance walls. We've helped similar orgs cut runtime
+in half. Worth a call?
+
+───────────────────────────────────────────────────────────────────────────
+❓ DISCOVERY QUESTIONS
+───────────────────────────────────────────────────────────────────────────
+
+1. What's your typical full test suite runtime today, and is it affecting
+   developer merge times?
+
+2. Are you seeing flaky tests that require manual triage, or do you have
+   automated quarantine in place?
+
+───────────────────────────────────────────────────────────────────────────
+✅ RECOMMENDED NEXT ACTIONS:
+───────────────────────────────────────────────────────────────────────────
+
+IMMEDIATE:
+[ ] Review and approve/edit email draft
+[ ] Send email today (strike while hiring is fresh)
+[ ] Add task in Salesforce
+
+IF POSITIVE RESPONSE:
+[ ] Schedule discovery call
+[ ] Ask discovery questions above
+[ ] Qualify: Current test infrastructure, pain level, timeline
+[ ] Demo: Smart Tests with their GitHub Actions setup
+
+IF NO RESPONSE IN 3 DAYS:
+[ ] LinkedIn connection request with message
+[ ] Follow-up email referencing QA scaling challenges
+
+═══════════════════════════════════════════════════════════════════════════
+RANK 2/20 | SCORE: 82 | TECHSTART INC
+═══════════════════════════════════════════════════════════════════════════
+
+📊 ACCOUNT OVERVIEW
+Company: TechStart Inc
+Industry: Software / SaaS
+Size: 320 engineers
+Domain: techstart.io
+Relationship: CBCI customer since 2023
+
+🎯 PRIMARY PLAY: Control_Plane
+Confidence: 95%
+
+🔔 WHY NOW (Top 3 Signals):
+1. ✅ CBCI renewal in 45 days [salesforce, today, 100% confidence]
+   → Renewal date: May 12, 2026
+
+2. ✅ "Governance" mentioned in Confluence [confluence, 6 days ago, 70% confidence]
+   → Account plan: "Need better governance across delivery tools"
+
+3. ✅ GitHub Actions + Jenkins detected [web, 14 days ago, 60% confidence]
+   → Multiple CI tools in use
+
+📌 SCORE BREAKDOWN:
+ICP Fit: 35/35 (Software company, CBCI customer, multi-tool)
+Trigger Strength: 30/25 (Renewal window - high value)
+Relationship: 15/15 (Existing customer, engaged contacts)
+Play Clarity: 14/15 (95% - all signals point to Control Plane)
+Technical Fit: 8/10 (SaaS-willing, cloud environment)
+TOTAL: 82/100 (capped from 102)
+
+👤 PRIMARY CONTACT:
+Name: Mike Chen
+Title: DevOps Director
+Email: mchen@techstart.io
+LinkedIn: linkedin.com/in/mikechen-devops
+Persona: DevOps_Leadership
+
+───────────────────────────────────────────────────────────────────────────
+📧 EMAIL DRAFT
+───────────────────────────────────────────────────────────────────────────
+
+TO: mchen@techstart.io
+SUBJECT: Your CBCI renewal + unified delivery visibility
+
+Hi Mike,
+
+Your CBCI renewal is coming up in May. I wanted to share something new:
+as part of your renewal, you can now get Unify Edition 1 at no additional
+cost.
+
+I saw from your internal notes that governance across delivery tools is a
+focus area. Unify gives you a single control plane across Jenkins, GitHub
+Actions, and any other tools your teams use—with automated compliance
+evidence and unified visibility.
+
+You keep running CBCI where you need it, and gain visibility everywhere.
+Worth a renewal conversation to walk through this?
+
+Best,
+[Your name]
+CloudBees
+
+───────────────────────────────────────────────────────────────────────────
+📞 CALL OPENER
+───────────────────────────────────────────────────────────────────────────
+
+"Mike, quick call about your May renewal. We have something new—Unify Edition 1—
+available at no extra cost with your CBCI renewal. It addresses the governance
+challenge you mentioned. Can I walk you through it?"
+
+───────────────────────────────────────────────────────────────────────────
+💼 LINKEDIN MESSAGE (184 chars)
+───────────────────────────────────────────────────────────────────────────
+
+Mike - your CBCI renewal is coming up. New offering (Unify) included at no
+extra cost. Addresses the governance visibility you mentioned. Quick call?
+
+───────────────────────────────────────────────────────────────────────────
+❓ DISCOVERY QUESTIONS
+───────────────────────────────────────────────────────────────────────────
+
+1. Beyond Jenkins and GitHub Actions, what other delivery tools are teams
+   using, and how are you tracking activity across them?
+
+2. For compliance audits, how are you currently collecting evidence from
+   all these different systems?
+
+───────────────────────────────────────────────────────────────────────────
+✅ RECOMMENDED NEXT ACTIONS:
+───────────────────────────────────────────────────────────────────────────
+
+IMMEDIATE:
+[ ] Review and approve email draft (existing customer - high priority)
+[ ] Send today (renewal timing is critical)
+[ ] Check Salesforce for renewal owner (confirm you're correct rep)
+
+IF POSITIVE RESPONSE:
+[ ] Schedule renewal + Unify discussion
+[ ] Involve solutions engineer for technical deep-dive
+[ ] Demo: Unify control plane with their multi-tool setup
+
+═══════════════════════════════════════════════════════════════════════════
+RANK 3/20 | SCORE: 78 | GLOBALBANK
+═══════════════════════════════════════════════════════════════════════════
+
+📊 ACCOUNT OVERVIEW
+Company: GlobalBank
+Industry: Financial Services
+Size: 850 engineers
+Domain: globalbank.com
+Relationship: Prior opportunity (closed-lost 8 months ago)
+
+🎯 PRIMARY PLAY: Control_Plane
+Confidence: 90%
+
+🔔 WHY NOW (Top 3 Signals):
+1. ✅ Audit pressure [confluence, 2 days ago, 75% confidence]
+   → Internal notes: "Compliance asking for delivery evidence"
+
+2. ✅ Prior closed-lost opportunity [salesforce, 8 months ago, 100% confidence]
+   → Lost reason: "Timing not right, revisit in 2026"
+
+3. ✅ Security engineer hiring [web, 10 days ago, 70% confidence]
+   → Job posting for "DevSecOps Engineer"
+
+📌 SCORE BREAKDOWN:
+ICP Fit: 32/35 (Large enterprise, regulated, multi-team)
+Trigger Strength: 22/25 (Audit pressure + revisit timing)
+Relationship: 12/15 (Prior opportunity, warm territory)
+Play Clarity: 14/15 (90% - audit and governance signals)
+Technical Fit: 6/10 (Regulated = conservative on SaaS)
+TOTAL: 78/100
+
+👤 PRIMARY CONTACT:
+Name: Sarah Johnson
+Title: Director of Security Engineering
+Email: sarah.johnson@globalbank.com
+LinkedIn: linkedin.com/in/sarah-johnson-security
+Persona: Security_Leadership
+
+───────────────────────────────────────────────────────────────────────────
+📧 EMAIL DRAFT
+───────────────────────────────────────────────────────────────────────────
+
+TO: sarah.johnson@globalbank.com
+SUBJECT: RE: Audit evidence collection
+
+Hi Sarah,
+
+I know we spoke last year and timing wasn't right. Reaching out now because
+I understand compliance is asking for delivery evidence across your toolchain.
+
+Since we last talked, we've helped several banks automate audit evidence
+collection with CloudBees Unify. It gives you automated compliance reporting
+across Jenkins, GitHub, and any other delivery tools—without changing your
+existing workflows.
+
+Given the audit timing and your new DevSecOps hire, worth revisiting? I can
+show you how other financial services teams solved this in 15 minutes.
+
+Best,
+[Your name]
+CloudBees
+
+───────────────────────────────────────────────────────────────────────────
+📞 CALL OPENER
+───────────────────────────────────────────────────────────────────────────
+
+"Sarah, is now a good time? We spoke last year about CloudBees—timing wasn't
+right then. I'm calling now because I heard compliance is asking for delivery
+evidence, and this is exactly what we've built Unify for. Quick question:
+how are you collecting audit evidence across your delivery tools today?"
+
+───────────────────────────────────────────────────────────────────────────
+💼 LINKEDIN MESSAGE (197 chars)
+───────────────────────────────────────────────────────────────────────────
+
+Sarah - revisiting our conversation from last year. Understand compliance
+is asking for delivery evidence. Built specifically for this. Worth 15 min?
+
+───────────────────────────────────────────────────────────────────────────
+❓ DISCOVERY QUESTIONS
+───────────────────────────────────────────────────────────────────────────
+
+1. How are you currently collecting and presenting delivery evidence for
+   audit teams across your CI/CD tools?
+
+2. How much manual effort does your team spend preparing for quarterly audits?
+
+───────────────────────────────────────────────────────────────────────────
+✅ RECOMMENDED NEXT ACTIONS:
+───────────────────────────────────────────────────────────────────────────
+
+IMMEDIATE:
+[ ] Review draft (re-engagement with prior closed-lost)
+[ ] Check Salesforce for updated contacts (8 months old)
+[ ] Verify Sarah still in role (run LinkedIn check)
+[ ] Send email this week (audit pressure is time-sensitive)
+
+IF POSITIVE RESPONSE:
+[ ] Reference prior conversation context
+[ ] Focus on compliance/audit use case (not general platform pitch)
+[ ] Involve security-focused SE for demo
+
+═══════════════════════════════════════════════════════════════════════════
+
+... [17 more accounts with full draft packages] ...
+
+═══════════════════════════════════════════════════════════════════════════
+📊 QUEUE STATISTICS
+═══════════════════════════════════════════════════════════════════════════
+
+Play Distribution:
+• Control_Plane: 8 accounts (40%)
+• Smart_Tests: 7 accounts (35%)
+• Release_Orchestration: 3 accounts (15%)
+• Feature_Management: 2 accounts (10%)
+
+Signal Sources (last 24h):
+• Salesforce: 12 signals
+• Gmail: 8 signals
+• Confluence: 5 signals
+• Web: 15 signals
+• LinkedIn: 3 signals
+
+Relationship Status:
+• Existing CBCI customers: 6 (renewal motion)
+• Prior opportunities: 4 (re-engagement)
+• Cold prospects: 10 (new outreach)
+
+───────────────────────────────────────────────────────────────────────────
+
+🤖 AGENT COMMANDS:
+
+@Andy show details for [company name]
+@Andy rewrite email for [company] with [angle]
+@Andy what signals for [company]?
+@Andy send email to [company]
+@Andy mark [company] as contacted
+@Andy remove [company] from queue
+
+═══════════════════════════════════════════════════════════════════════════
+Generated by: NanoClaw BDR Automation
+Database: ~/Claude/nanoclaw/data/bdr-automation.db
+Config: ~/Claude/nanoclaw/.claude/skills/add-bdr-automation/config/
+═══════════════════════════════════════════════════════════════════════════

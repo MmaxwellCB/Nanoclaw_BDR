@@ -1,0 +1,177 @@
+{
+  "renewal": {
+    "type": "trigger",
+    "play": null,
+    "confidence": 90
+  },
+  "renewal date": {
+    "type": "trigger",
+    "play": null,
+    "confidence": 95
+  },
+  "jenkins": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "github actions": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "gitlab": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "gitlab ci": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "circleci": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "circle ci": {
+    "type": "tech_signal",
+    "play": "Control_Plane",
+    "confidence": 85
+  },
+  "flaky test": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 90
+  },
+  "flaky tests": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 90
+  },
+  "test suite slow": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 85
+  },
+  "slow tests": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 85
+  },
+  "ci cost": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 80
+  },
+  "ci costs": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 80
+  },
+  "test timeout": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 85
+  },
+  "test timeouts": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 85
+  },
+  "release coordination": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 90
+  },
+  "deployment visibility": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 85
+  },
+  "manual approval": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 80
+  },
+  "manual approvals": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 80
+  },
+  "release bottleneck": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 85
+  },
+  "deployment delays": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 85
+  },
+  "feature flag": {
+    "type": "tech_signal",
+    "play": "Feature_Management",
+    "confidence": 90
+  },
+  "feature flags": {
+    "type": "tech_signal",
+    "play": "Feature_Management",
+    "confidence": 90
+  },
+  "rollback": {
+    "type": "pain_signal",
+    "play": "Feature_Management",
+    "confidence": 75
+  },
+  "progressive delivery": {
+    "type": "tech_signal",
+    "play": "Feature_Management",
+    "confidence": 90
+  },
+  "canary deployment": {
+    "type": "tech_signal",
+    "play": "Feature_Management",
+    "confidence": 85
+  },
+  "audit": {
+    "type": "trigger",
+    "play": "Control_Plane",
+    "confidence": 70
+  },
+  "security review": {
+    "type": "trigger",
+    "play": "Control_Plane",
+    "confidence": 75
+  },
+  "compliance": {
+    "type": "trigger",
+    "play": "Control_Plane",
+    "confidence": 75
+  },
+  "soc 2": {
+    "type": "trigger",
+    "play": "Control_Plane",
+    "confidence": 80
+  },
+  "pipeline slow": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 85
+  },
+  "build time": {
+    "type": "pain_signal",
+    "play": "Smart_Tests",
+    "confidence": 70
+  },
+  "deployment failure": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 85
+  },
+  "failed deployment": {
+    "type": "pain_signal",
+    "play": "Release_Orchestration",
+    "confidence": 85
+  }
+}
